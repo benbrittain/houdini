@@ -201,6 +201,7 @@ This will result in duplicate queries. If you are trying to ensure there is alwa
 			session: context.session,
 			policy: policy,
 			stuff: {},
+			abortController: params.abortController,
 		})
 
 		// if we have to track when the fetch is done,
